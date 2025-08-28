@@ -67,7 +67,7 @@ main {
   background-color: var(--brand-color-dark);
   padding: 4px 8px;
   border-radius: 4px;
-  font: 700 14px/120% var(--font-family);
+  font: 600 12px/120% var(--font-family);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-color-primary);

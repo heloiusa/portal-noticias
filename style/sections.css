@@ -8,24 +8,24 @@
     position: relative;
     border-radius: 8px;
     overflow: hidden;
-     &::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(
-            180deg,
-            transparent 0%,
-            #020617
-        );
-     }
-     figcaption{
-        position: absolute;
-        bottom: 0;
-        padding: 24px;
-        h2 {
-            margin-top: 8px;
-        }
-     }
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 0%, #020617);
+
+      &:has(.text-lg){
+        padding: 12px;
+      }
+    }
+    figcaption {
+      position: absolute;
+      bottom: 0;
+      padding: 24px;
+      h2 {
+        margin-top: 8px;
+      }
+    }
   }
 }
 
