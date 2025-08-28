@@ -19,6 +19,8 @@ section header {
 }
 
 #featured {
+  grid-area: featured;
+
   img {
     height: 100%;
     object-fit: cover;
@@ -50,6 +52,8 @@ section header {
 }
 
 #weekly {
+  grid-area: weekly;
+
   & > div {
     grid-template-columns: repeat(4, 292px);
   }
@@ -62,14 +66,52 @@ section header {
     position: relative;
 
     .content-tag {
-        position: absolute;
-        top: 8px;
-        left: 8px;
+      position: absolute;
+      top: 8px;
+      left: 8px;
     }
 
     p {
-        margin-top: 8px;
-        font-weight: 800;
+      margin-top: 8px;
+      font-weight: 800;
     }
+  }
+}
+
+#ai {
+  grid-area: ai;
+  img {
+    width: 176px;
+    height: 176;
+    border-radius: 8px;
+  }
+
+  h3 {
+    margin-block: 8px 4px;
+  }
+}
+
+#ads {
+  img {
+    border-radius: 8px;
+    width: 488px;
+    object-fit: cover;
+  }
+}
+
+#more {
+  img {
+    width: 72px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  h3 {
+    margin-top: 8px;
+  }
+
+  article {
+    justify-content: center;
+    align-items: center;
   }
 }
